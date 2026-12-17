@@ -1,0 +1,7 @@
+opencv-python>=4.10
+mediapipe>=0.10.14
+moderngl>=5.12
+glfw>=2.7
+numpy>=1.26
+PyGLM>=2.8
+Pillow>=10.4
